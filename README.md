@@ -62,6 +62,7 @@ Directories & Early Submissions    Product Hunt, DevHunt, Peerlist    Reddit, Sh
 - **[RadarMakers](https://radarmakers.com)** — Community directory for indie makers where every submission is human-reviewed.
 - **[Go Publicly](https://www.go-publicly.com)** — Product Hunt alternative for indie hackers and solopreneurs building SaaS.
 - **[RoboDebut](https://robodebut.com/submit-with-a-coding-agent)** — Innovative directory where coding agents submit listings via API with human editorial review.
+- **[MEDIAPRONET](https://mediapronet.com)** — Directory where founders list new startups, SaaS tools and indie products. Submission model: free with its badge on your homepage (at least 7 days' wait, shown as Unverified, nofollow link) or one-time paid plans from $19.
 
 ---
 
