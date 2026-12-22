@@ -87,6 +87,7 @@ Directories, press, slow queues     Product Hunt                 DevHunt, Peerli
 
 - **[Altern](https://altern.ai)** — Curated directory of AI products, SaaS alternatives, and tools for makers.
 - **[uNeed (You Need Best)](https://uneed.best)** — Hand-curated directory of the best tools and AI products with daily rankings.
+- **[Tool Index](https://toolindex.net)** — Curated directory of AI tools, SaaS and developer software; free with a link back, or paid from $29.99.
 - **[AISOTools](https://aisotools.com)** — AI directory featuring AI-search visibility monitoring (tracks whether ChatGPT/Perplexity recommend your tool).
 - **[The Agents Index](https://theagentsindex.com)** — Quality-gated directory of autonomous AI agents and developer tools with benchmark verdicts.
 - **[CitedIndex](https://citedindex.com)** — Researched directory of AI-visibility and Generative Engine Optimization (GEO) tools.
