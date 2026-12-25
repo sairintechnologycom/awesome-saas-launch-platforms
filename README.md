@@ -130,6 +130,7 @@ Directories, press, slow queues     Product Hunt                 DevHunt, Peerli
 
 ## 🗂️ SaaS & Software Directories
 
+- **[CodeTrendy](https://codetrendy.com/submit)** — Directory where builders list and discover new startups, dev tools and online products. Free listing needs a badge on your homepage, waits at least 30 days and is shown as Unverified; paid listings from $21 one-time go live at once. _(checked 2026-12-25)_
 - **[SaaSHub](https://www.saashub.com/services/submit)** — Independent software marketplace. Free submission with an approval queue; list your competitors on the form or it drops to the back of the queue. Released products only (no waiting lists). _(checked 2026-11-28)_
 - **[Software Suggest](https://www.softwaresuggest.com/vendors)** — See India section. _(checked 2026-11-28)_
 
