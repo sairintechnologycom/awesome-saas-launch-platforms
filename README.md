@@ -7,7 +7,7 @@
 
 A curated, comprehensive directory of **product launch platforms, directories, communities, and marketplaces** where indie founders, developer tool creators, and AI startups can launch, gain traction, earn initial backlinks, and acquire their first 100 customers.
 
-Maintained by **[ShipKram](https://shipkram.com/?utm_source=github&utm_medium=referral&utm_campaign=awesome-saas-launch-platforms)**, which turns your homepage into a dated launch plan: 5–8 channels that fit your audience, copy written for each, a reminder the morning each one is due, and tracked links that show which channels brought signups.
+Maintained by **[ShipKram](https://shipkram.com/?utm_source=github&utm_medium=referral&utm_campaign=awesome-saas-launch-platforms)**, which turns your homepage into a dated launch plan: 5–8 channels that fit your product, a date for each, and tracked links that show which channels brought signups. Standard and Premium plans add copy for each channel, or a writing brief where a channel bans AI text, and a reminder the morning each one is due. Plans start at ₹999 one-time.
 
 > **Don't want to work through this list yourself?** [Get a ShipKram plan for your product](https://shipkram.com/?utm_source=github&utm_medium=referral&utm_campaign=awesome-saas-launch-platforms): ready within minutes of payment.
 
@@ -143,7 +143,7 @@ Directories, press, slow queues     Product Hunt                 DevHunt, Peerli
 
 ## 🛠️ Launch Preparation & Tracking Tools
 
-- **[ShipKram](https://shipkram.com/?utm_source=github&utm_medium=referral&utm_campaign=awesome-saas-launch-platforms)** — Turns your homepage into a launch plan: 5–8 channels picked for your audience with the reason for each, copy written for each within its limits, a calendar spread a couple a day, a reminder email the morning each one is due, and tracked links with a results check-in two weeks after launch. ₹2,999 one-time (~$35).
+- **[ShipKram](https://shipkram.com/?utm_source=github&utm_medium=referral&utm_campaign=awesome-saas-launch-platforms)** — Turns your homepage into a launch plan: 5–8 channels picked for your product with the reason for each, a dated calendar and tracked links. Standard and Premium add copy for each channel (a writing brief where a channel bans AI text), a reminder email the morning each one is due and a results check-in two weeks after launch. From ₹999 one-time; Standard is ₹2,999 (~$35).
 - **[Carrd](https://carrd.co)** — Lightning-fast, responsive landing page builder for validation and pre-launch email collection.
 - **[Mode VC Founder Workbench](https://modevc.com/tools)** — 18 free startup financial calculators (SAFE dilution, 409A strike price, unit economics).
 
